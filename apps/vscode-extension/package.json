@@ -305,11 +305,11 @@
     "validate:vsix": "bun run ../../scripts/validateVsix.ts"
   },
   "devDependencies": {
-    "@types/bun": "^1.2.0",
-    "@types/vscode": "^1.85.0",
-    "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "4.1.0",
-    "typescript": "^7.0.2"
+    "@types/bun": "^1.5.0",
+    "@types/vscode": "^1.150.0",
+    "@vscode/test-electron": "^4.0.0",
+    "@vscode/vsce": "4.1.1",
+    "typescript": "^7.1.2"
   },
   "icon": "media/icon.png"
 }
